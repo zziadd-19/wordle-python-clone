@@ -1,5 +1,5 @@
 # PYTHON WORDLE
-#### Video Demo: <>
+#### Video Demo: <https://youtu.be/7USLohjoOZY>
 #### Description:
     My project implements the famous game that we all know and love, wordle, fully using python.
     It's a game where you are required to guess a 5-lettered word in 6 tries.
